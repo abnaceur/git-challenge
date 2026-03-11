@@ -21,7 +21,11 @@ contract NFTMarketplace is ERC721URIStorage {
     //The structure to store info about a listed token
     struct ListedToken {
         uint256 tokenId;
+<<<<<<< HEAD
 	address payable master;
+=======
+	address payable dev;
+>>>>>>> aa4d1b4 (feat: add dev address)
         address payable owner;
         address payable seller;
         uint256 price;
@@ -94,6 +98,7 @@ contract NFTMarketplace is ERC721URIStorage {
         idToListedToken[tokenId] = ListedToken(
             tokenId,
             payable(address(this)),
+            payable(msg.sender),
             payable(msg.sender),
             price,
             true
