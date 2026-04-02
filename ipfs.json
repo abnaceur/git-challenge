@@ -6,11 +6,7 @@
   "external_url": "https://curiousaddys.com/addy/1000",
   "attributes": [
     {
-<<<<<<< HEAD
       "trait_type": "master",
-=======
-      "trait_type": "dev",
->>>>>>> 469bb1c (feat: add dev ipfs)
       "value": "dev"
     },
     {
